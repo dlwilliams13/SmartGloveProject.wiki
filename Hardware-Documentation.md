@@ -1,4 +1,3 @@
-# Hardware Documentation
 ## Overview
 
 - **Purpose**: 
